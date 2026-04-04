@@ -1,3 +1,4 @@
+// AI logic for safe route calculation based on traffic, crime and crowd
 const calculateScore = (traffic, crime, crowd) => {
     return 10 - (traffic * 0.4 + crime * 0.4 + crowd * 0.2);
 };
