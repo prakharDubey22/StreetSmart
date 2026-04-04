@@ -16,7 +16,7 @@ router.post("/generate", async (req, res) => {
     });
   }
 
-  try {
+  try { 
     const civicIssues = await Civic.find();
 
     const result = getBestRoutes(source, destination, civicIssues);
